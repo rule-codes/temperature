@@ -1,9 +1,0 @@
-description: "Temperature for Swift: thermodynamic temperature, in kelvins, as a kind of quantity."
-topics:
-  - primitives
-  - quantity
-  - physics
-homepage: "https://rule.codes"
-readme:
-  family: E
-class: atom
