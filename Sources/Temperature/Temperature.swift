@@ -1,4 +1,4 @@
-@frozen public enum Temperature {}
+public enum Temperature {}
 
 extension Temperature: Quantity.Kind {
     public static var dimension: Quantity.Dimension { Quantity.Dimension(temperature: 1) }
